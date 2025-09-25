@@ -30,8 +30,8 @@ export default function Home() {
         <Tabs defaultValue="standard" className="w-full max-w-md">
           <TabsList className="grid w-full grid-cols-3 bg-neutral-900">
             <TabsTrigger value="standard">Standard</TabsTrigger>
-            <TabsTrigger value="ai">AI-Powered</TabsTrigger>
-            <TabsTrigger value="privacy">Privacy</TabsTrigger>
+            <TabsTrigger value="ai">AI</TabsTrigger>
+            <TabsTrigger value="private">Private</TabsTrigger>
           </TabsList>
         </Tabs>
 

@@ -3,7 +3,7 @@ import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 
 const presetColors = [
-  "#00FFEE", // Default Neon
+  "#8A2BE2", // BlueViolet (our new default)
   "#FF007F", // Retro Pink
   "#F7B538", // AMOLED Gold
   "#724CF9", // Vivid Violet
@@ -29,7 +29,7 @@ export function ThemeCustomizer() {
       </div>
       <div className="space-y-2">
         <Label htmlFor="custom-hex">Custom HEX</Label>
-        <Input id="custom-hex" placeholder="#00FFEE" className="w-40" />
+        <Input id="custom-hex" placeholder="#8A2BE2" className="w-40" />
       </div>
     </div>
   );
